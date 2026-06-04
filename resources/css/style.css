@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fff8e1;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #ffd54f;
+    color: #1a237e;
+    padding: 1.5rem 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.img-logo {
+    height: 60px;
+}
+
+.logo h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 2rem;
+    justify-content: center;
+    flex: 1;
+}
+
+/* FORMULARIO */
+.div_formulario {
+    flex: 1 1 350px;
+    background-color: #fefefe;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    padding: 2rem;
+}
+
+.div_formulario h2 {
+    font-size: 1.5rem;
+    color: #1a237e;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+input {
+    padding: 0.9rem 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border 0.2s ease;
+    background-color: #fffde7;
+}
+
+input:focus {
+    border-color: #ffd54f;
+    outline: none;
+}
+
+button[type="submit"] {
+    padding: 0.9rem 1rem;
+    background-color: #ffd54f;
+    color: #1a237e;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #fbc02d;
+}
+
+/* LISTADO DE EMPLEADOS */
+.div_listado {
+    flex: 2 1 500px;
+    background-color: #fefefe;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    padding: 2rem;
+}
+
+.div_listado h2 {
+    font-size: 1.5rem;
+    color: #1a237e;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.div_empleados {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    max-height: 400px;
+    overflow-y: auto;
+    padding-right: 0.5rem;
+}
+
+.div_empleados p {
+    background-color: #fffde7;
+    padding: 1rem;
+    border-radius: 8px;
+    color: #333;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+hr {
+    width: 100%;
+    height: 1px;
+}
+
+.btn {
+    padding: 5px 10px;
+    border: none;
+    margin: 0 5px;
+    color: white;
+    border-radius: 50px;
+}
+
+.btn_editar {
+    background-color: green;
+}
+
+.btn_eliminar {
+    background-color: red;
+}
+
+/* FOOTER */
+footer {
+    background-color: #fff9c4;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: #1a237e;
+    box-shadow: 0 -2px 10px rgba(0,0,0,0.05);
+    margin-top: auto;
+}
